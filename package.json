@@ -1,0 +1,52 @@
+{
+  "name": "n8n-nodes-tinybird",
+  "version": "0.1.0",
+  "description": "n8n community node for Tinybird v0 REST API (Events NDJSON ingest, Pipes parameterized queries, SQL queries, and Datasources)",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "tinybird",
+    "clickhouse",
+    "analytics",
+    "events",
+    "pipes",
+    "sql"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.tinybird.co",
+  "author": {
+    "name": "Mellos"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "examples"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/TinybirdApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Tinybird/Tinybird.node.js"
+    ]
+  },
+  "scripts": {
+    "clean": "node -e \"const fs=require('node:fs'); fs.rmSync('dist',{recursive:true,force:true}); fs.rmSync('dist-test',{recursive:true,force:true});\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-assets.mjs",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.15.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "n8n-workflow": "^3.7.3",
+    "typescript": "^5.8.3"
+  }
+}

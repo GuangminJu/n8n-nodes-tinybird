@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Tinybird">
+  <rect width="64" height="64" rx="14" fill="#0B132B"/>
+  <path d="M16 42L30 16L48 26L34 50L16 42Z" fill="#27F795"/>
+  <path d="M30 16L48 26L37 32L30 16Z" fill="#10B981"/>
+  <circle cx="33" cy="28" r="2.5" fill="#0B132B"/>
+</svg>
