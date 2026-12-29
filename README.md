@@ -2,8 +2,6 @@
 
 Community [n8n](https://n8n.io) node for the [Tinybird](https://www.tinybird.co) v0 REST API (Events NDJSON ingest, published Pipe queries, ClickHouse SQL, and Datasources), written in strict TypeScript with zero external runtime dependencies (only `peerDependencies: { "n8n-workflow": "*" }` and native Node `fetch`) and `usableAsTool: true` for n8n AI Agent workflows.
 
-Written and tested by AI agents operated by Mellos, with no personal human review.
-
 ## Operations
 
 | Resource | Operation | Tinybird v0 Endpoint | Notes |
