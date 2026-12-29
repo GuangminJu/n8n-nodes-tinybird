@@ -381,6 +381,6 @@ describe('TinybirdApi credential & Tinybird n8n node', () => {
 			assert.equal(existsSync(resolve(repoRoot, relPath)), true, `Missing build artifact: ${relPath}`);
 		}
 		assert.equal(existsSync(resolve(repoRoot, 'dist/nodes/Tinybird/tinybird.svg')), true);
-		assert.equal(existsSync(resolve(repoRoot, 'README.md')), false);
+		assert.equal(existsSync(resolve(repoRoot, 'README.md')), true);
 	});
 });
